@@ -1,0 +1,10 @@
+/tools/*
+!/tools/check-links.cjs
+*.zip
+*.png
+*.html
+!index.html
+*.htm
+*.mhtml
+*_files/
+
