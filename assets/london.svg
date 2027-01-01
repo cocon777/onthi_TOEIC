@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 300">
+<defs>
+<g id="window"><rect width="23" height="22" rx="4" fill="#343169"/><path fill="#b5dcff" d="M3 2h16v15H3z"/><path fill="#eefaff" d="M4 2h9L4 13z"/></g>
+<g id="w"><use href="#window"/><use href="#window" x="28"/><use href="#window" x="56"/><use href="#window" x="84"/></g>
+<g id="wheel"><circle r="16" fill="#262552"/><circle r="8" fill="#fff"/><circle r="4" fill="#aab5f4"/></g>
+<g id="tree"><path fill="#4d958a" d="M0 0q-40 9-18-53t37 0Q37 9 0 0Z"/><path d="M0-56v89m-11-70L0-21l12-17" fill="none" stroke="#265168" stroke-width="3"/></g>
+</defs>
+<g fill="#fff" opacity=".95"><path d="M0 103q4-15 24-13 12-46 46-14 15-2 21 14 21-3 23 13Z"/><path d="M166 143q9-10 21-8 14-23 29-7 18-5 22 5 18 0 24 10Z"/></g>
+<path d="M0 194h23v-27h14v-12h31v26h24v-49h42v44h30v-22h27v25h24v-17h15v29h22v64H0" fill="#cecafa"/>
+<g stroke="#b9b2ef" stroke-width="3" fill="none"><circle cx="36" cy="169" r="69"/><path d="m36 169 69 0m-69 0 51-45m-51 45v-68m0 68-51-45m51 45 51 45m-51-45 29 89m-29-89-30 89"/></g>
+<circle cx="36" cy="169" r="9" fill="#aba2eb"/>
+<g transform="translate(122 248) rotate(-6) scale(1 .82)" stroke="#373061" stroke-width="2.6" stroke-linejoin="round">
+<path fill="#f2aa4d" d="M-25 0v-149h52V0z"/><path fill="#ffd780" d="M-25 0v-147h43V0z"/><path d="M-18-132V0m8-132V0m8-132V0m8-132V0m8-132V0" stroke="#b87244" stroke-width="4"/>
+<path fill="#f6b453" d="M-30-148h59v-53h-59z"/><path fill="#514f9c" d="M-32-201h62L15-222h-33z"/><path fill="#ffd474" d="M-15-222h25v-15h-25z"/><path fill="#403575" d="M-18-237h32L-2-274z"/><path d="M-2-274v-13"/>
+<circle cx="-2" cy="-278" r="3" fill="#ffcd51"/><path fill="#ffd274" d="M-34-149h66v9h-66zM-34-204h66v7h-66z"/>
+<circle cx="-4" cy="-173" r="21" fill="#fffbdf"/><path d="M-4-190v4m0 26v4m-16-17h4m23 0h4m-19-12 4 12 11-7" fill="none" stroke-linecap="round"/>
+</g>
+<use href="#tree" x="22" y="220"/><use href="#tree" x="58" y="235"/><use href="#tree" x="251" y="222"/>
+<ellipse cx="140" cy="267" rx="165" ry="11" fill="#b6b0ec" opacity=".65"/>
+<g transform="translate(68 146) rotate(-2 92 64)">
+<g stroke="#37264d" stroke-width="3" stroke-linejoin="round">
+<path d="M1 104V21Q1 3 24 3h129q23 0 23 24v25l14 16v39H1z" fill="#ee474b"/>
+<path d="M146 4q30-3 30 22v27l14 15v40h-44z" fill="#d4364c"/>
+<path d="M153 68h33v20h-33zm0-51h21v22h-21z" fill="#95caf9"/>
+<path d="M122 67h17v40h-17z" fill="#332c5e"/><rect y="102" x="-2" width="196" height="8" rx="4" fill="#3d365a"/>
+</g>
+<use href="#w" x="9" y="17"/><use href="#window" x="118" y="17"/>
+<use href="#w" x="9" y="67"/>
+<rect x="9" y="45" width="131" height="16" rx="3" fill="#fff5ce"/>
+<text x="76" y="57" text-anchor="middle" font-family="Arial" font-size="12" letter-spacing="3" font-weight="bold" fill="#35284f">LONDON</text>
+<rect x="151" y="45" width="24" height="15" rx="3" fill="#322a55"/><text x="156" y="56" fill="white" font-family="Arial" font-size="11" font-weight="bold">24</text>
+<circle cx="182" cy="96" r="4" fill="#ffe886"/>
+<use href="#wheel" x="34" y="109"/><use href="#wheel" x="152" y="109"/>
+</g>
+<path d="M225 57q29-9 49 8t-4 24q-18-5 6-25l32-21" stroke-dasharray="4 6" stroke="#7361c8" fill="none" stroke-width="2"/>
+<path d="m189 65 43-26-9 32-8-11-8 8 1-11z" fill="#fff" stroke="#5e53ad" stroke-width="2" stroke-linejoin="round"/><path d="m208 57 24-18-17 21" fill="#bbb1ff"/>
+<path fill="#fbad22" d="m47 22 4 11 9 4-9 4-4 11-4-11-9-4 9-4zM283 147l3 9 8 3-8 4-3 8-3-8-8-4 8-3z"/>
+</svg>

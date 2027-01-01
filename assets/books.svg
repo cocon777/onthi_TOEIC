@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 300">
+<defs>
+<g id="book" stroke="#302854" stroke-width="3" stroke-linejoin="round"><path d="M106 0H0Q-18 15 0 32h205V0Z" fill="currentColor"/><path d="M72 4h132q-6 12 0 24H72q-14-12 0-24Z" fill="#fffbe3"/><path d="M21 1v30m7-30v30" stroke="#fff4ca"/><path d="M95 13h104m-110 7h42" stroke="#edc695" stroke-width="1.5"/></g>
+<g id="ear" stroke="#292159" stroke-width="3"><rect x="-28" y="-34" width="40" height="74" rx="18" fill="#7163e3"/><rect x="-12" y="-40" width="26" height="86" rx="13" fill="#403494"/><rect x="-5" y="-39" width="19" height="82" rx="10" fill="#5043b8" stroke="none"/><path d="M-24-19q-2-8 6-10" fill="none" stroke="#c8baff" stroke-linecap="round" stroke-width="4"/></g></defs>
+<ellipse cx="209" cy="268" rx="148" ry="13" fill="#c9c2f4"/>
+<path fill="#aea3eb" d="M308 234q-7-50 32-95v94zm-19-8q-56-41-39-81 49 16 39 81" />
+<path d="M71 235q-27-54-51-44-7 24 51 44m3 4q-37-72-5-83 18 6 5 83" fill="#73bc97"/>
+<use href="#book" x="90" y="231" color="#7060e8"/>
+<use href="#book" x="72" y="197" color="#f7ad28"/>
+<use href="#book" x="99" y="163" color="#f35a55"/>
+<g transform="translate(188 116) rotate(13)" fill="none" stroke="#302654" stroke-width="23" stroke-linecap="round">
+<path d="M-86 24v-16a86 86 0 0 1 172 0v16"/>
+<path d="M-86 24v-16a86 86 0 0 1 172 0v16" stroke="#7466e9" stroke-width="17"/>
+<path d="M-79-29Q-46-104 33-77" stroke="#c3beff" stroke-width="4"/>
+<path d="M-64-42Q-14-105 53-53" stroke-width="16"/><path d="M-64-42Q-14-105 53-53" stroke-width="10" stroke="#5444c0"/></g>
+<use href="#ear" transform="translate(104 122) rotate(-8)"/>
+<use href="#ear" transform="translate(254 154) rotate(30) scale(-1 1)"/>
+<g fill="#5845c6"><rect x="142" y="116" width="7" height="22" rx="4"/><rect x="154" y="106" width="7" height="42" rx="4"/><rect x="166" y="94" width="7" height="66" rx="4"/><rect x="178" y="109" width="7" height="36" rx="4"/><rect x="190" y="101" width="7" height="52" rx="4"/><rect x="202" y="117" width="7" height="20" rx="4"/></g>
+<path d="M50 40q-30 0-30 25t30 25h15l15 10-2-14q19-5 17-25-1-21-25-21Z" fill="#fff" stroke="#7565d7" stroke-width="2"/>
+<text x="33" y="72" font-size="18" font-weight="bold" font-family="Arial" transform="rotate(-8 55 63)" fill="#423298">Hello!</text>
+<path fill="#ffb221" d="m39 122 4 10 9 4-9 4-4 11-4-11-10-4 10-4zM291 43l6 14 11 5-11 4-6 14-5-14-11-4 11-5z"/>
+<g stroke="#564699" stroke-width="3" stroke-linecap="round"><path d="m285 105 12-8m-7 18 17 2M87 26l-6-11m14 9 3-15"/></g>
+</svg>
